@@ -261,11 +261,11 @@
   </div>
 
   <div class="nutrition-tabs">
-    <button class="nutrition-tab active" onclick="showNutrition('jeerakasala', this)">Jeerakasala</button>
-    <button class="nutrition-tab" onclick="showNutrition('matta', this)">Red Matta</button>
-    <button class="nutrition-tab" onclick="showNutrition('kavuni', this)">Black Kavuni</button>
-    <button class="nutrition-tab" onclick="showNutrition('sonamasuri', this)">Sona Masuri</button>
-    <button class="nutrition-tab" onclick="showNutrition('navara', this)">Navara</button>
+    <button class="nutrition-tab active" onclick="showNutrition('jeerakasala', this)" data-t="nt1">Jeerakasala</button>
+    <button class="nutrition-tab" onclick="showNutrition('matta', this)" data-t="nt2">Red Matta</button>
+    <button class="nutrition-tab" onclick="showNutrition('kavuni', this)" data-t="nt3">Black Kavuni</button>
+    <button class="nutrition-tab" onclick="showNutrition('sonamasuri', this)" data-t="nt4">Sona Masuri</button>
+    <button class="nutrition-tab" onclick="showNutrition('navara', this)" data-t="nt5">Navara</button>
   </div>
 
   <div id="nut-jeerakasala" class="nutrition-panel active">
@@ -299,7 +299,7 @@
   <div id="nut-matta" class="nutrition-panel">
     <div class="nutrition-facts">
       <h3 data-t="nf_title">Nutrition Facts</h3>
-      <div class="nf-serving">Serving size: 1 cup cooked (195g) · Red Matta</div>
+      <div class="nf-serving" data-t="nf_m_serving">Serving size: 1 cup cooked (195g) · Red Matta</div>
       <div class="nf-row major"><span data-t="nf_calories">Calories</span><span>215</span></div>
       <div class="nf-row major"><span data-t="nf_fat">Total Fat</span><span>1.9g</span></div>
       <div class="nf-row sub"><span data-t="nf_satfat">Saturated Fat</span><span>0.4g</span></div>
@@ -309,18 +309,18 @@
       <div class="nf-row sub"><span data-t="nf_sugar">Sugars</span><span>0.5g</span></div>
       <div class="nf-row major"><span data-t="nf_protein">Protein</span><span>5.5g</span></div>
       <div class="nf-row"><span data-t="nf_iron">Iron</span><span class="nf-dv">18% DV</span></div>
-      <div class="nf-row"><span>Zinc</span><span class="nf-dv">12% DV</span></div>
+      <div class="nf-row"><span data-t="nf_zinc">Zinc</span><span class="nf-dv">12% DV</span></div>
       <div class="nf-row"><span data-t="nf_magnesium">Magnesium</span><span class="nf-dv">22% DV</span></div>
     </div>
     <div class="nutrition-info">
-      <h4>Why Red Matta is special</h4>
-      <p>Red Matta's bran layer is rich in proanthocyanidins — the same flavonoid class found in red wine and dark chocolate, associated with cardiovascular protection. It delivers nearly 3× the fibre of white rice.</p>
+      <h4 data-t="nf_m_title">Why Red Matta is special</h4>
+      <p data-t="nf_m_p">Red Matta's bran layer is rich in proanthocyanidins — the same flavonoid class found in red wine and dark chocolate, associated with cardiovascular protection. It delivers nearly 3× the fibre of white rice.</p>
       <ul class="benefit-list">
-        <li>Exceptional magnesium content supports muscle and nerve function</li>
-        <li>High fibre aids gut health and feeds beneficial microbiome bacteria</li>
-        <li>Significantly lower glycaemic index than white rice (GI ~55 vs ~72)</li>
-        <li>Iron content makes it valuable for anaemia-prone populations</li>
-        <li>Traditional post-partum food in Kerala — prescribed for new mothers</li>
+        <li data-t="nf_m_b1">Exceptional magnesium content supports muscle and nerve function</li>
+        <li data-t="nf_m_b2">High fibre aids gut health and feeds beneficial microbiome bacteria</li>
+        <li data-t="nf_m_b3">Significantly lower glycaemic index than white rice (GI ~55 vs ~72)</li>
+        <li data-t="nf_m_b4">Iron content makes it valuable for anaemia-prone populations</li>
+        <li data-t="nf_m_b5">Traditional post-partum food in Kerala — prescribed for new mothers</li>
       </ul>
     </div>
   </div>
@@ -328,7 +328,7 @@
   <div id="nut-kavuni" class="nutrition-panel">
     <div class="nutrition-facts">
       <h3 data-t="nf_title">Nutrition Facts</h3>
-      <div class="nf-serving">Serving size: 1 cup cooked (180g) · Black Kavuni</div>
+      <div class="nf-serving" data-t="nf_k_serving">Serving size: 1 cup cooked (180g) · Black Kavuni</div>
       <div class="nf-row major"><span data-t="nf_calories">Calories</span><span>240</span></div>
       <div class="nf-row major"><span data-t="nf_fat">Total Fat</span><span>2.3g</span></div>
       <div class="nf-row sub"><span data-t="nf_satfat">Saturated Fat</span><span>0.5g</span></div>
@@ -336,19 +336,19 @@
       <div class="nf-row major"><span data-t="nf_carb">Total Carbohydrate</span><span>46g</span></div>
       <div class="nf-row sub"><span data-t="nf_fibre">Dietary Fibre</span><span>3.8g · <span class="nf-dv">14%</span></span></div>
       <div class="nf-row major"><span data-t="nf_protein">Protein</span><span>6.8g</span></div>
-      <div class="nf-row"><span>Anthocyanins</span><span class="nf-dv">★★★★</span></div>
+      <div class="nf-row"><span data-t="nf_antho">Anthocyanins</span><span class="nf-dv">★★★★</span></div>
       <div class="nf-row"><span data-t="nf_iron">Iron</span><span class="nf-dv">14% DV</span></div>
-      <div class="nf-row"><span>Vitamin E</span><span class="nf-dv">10% DV</span></div>
+      <div class="nf-row"><span data-t="nf_vite">Vitamin E</span><span class="nf-dv">10% DV</span></div>
     </div>
     <div class="nutrition-info">
-      <h4>Why Black Kavuni is special</h4>
-      <p>The deep black-purple colour signals an exceptionally high anthocyanin content — potent antioxidants that neutralise free radicals and are linked to reduced inflammation, improved vision health, and cardiovascular protection.</p>
+      <h4 data-t="nf_k_title">Why Black Kavuni is special</h4>
+      <p data-t="nf_k_p">The deep black-purple colour signals an exceptionally high anthocyanin content — potent antioxidants that neutralise free radicals and are linked to reduced inflammation, improved vision health, and cardiovascular protection.</p>
       <ul class="benefit-list">
-        <li>Among the highest anthocyanin concentrations of any rice variety</li>
-        <li>Highest protein content in our collection (6.8g per cup cooked)</li>
-        <li>Vitamin E content supports skin health and immune function</li>
-        <li>Traditional use in Tamil and Karnataka festivals as prasadam</li>
-        <li>Striking purple colour when cooked — transforms any dish visually</li>
+        <li data-t="nf_k_b1">Among the highest anthocyanin concentrations of any rice variety</li>
+        <li data-t="nf_k_b2">Highest protein content in our collection (6.8g per cup cooked)</li>
+        <li data-t="nf_k_b3">Vitamin E content supports skin health and immune function</li>
+        <li data-t="nf_k_b4">Traditional use in Tamil and Karnataka festivals as prasadam</li>
+        <li data-t="nf_k_b5">Striking purple colour when cooked — transforms any dish visually</li>
       </ul>
     </div>
   </div>
@@ -356,26 +356,26 @@
   <div id="nut-sonamasuri" class="nutrition-panel">
     <div class="nutrition-facts">
       <h3 data-t="nf_title">Nutrition Facts</h3>
-      <div class="nf-serving">Serving size: 1 cup cooked (186g) · Heritage Sona Masuri</div>
+      <div class="nf-serving" data-t="nf_s_serving">Serving size: 1 cup cooked (186g) · Heritage Sona Masuri</div>
       <div class="nf-row major"><span data-t="nf_calories">Calories</span><span>195</span></div>
       <div class="nf-row major"><span data-t="nf_fat">Total Fat</span><span>0.5g</span></div>
       <div class="nf-row major"><span data-t="nf_sodium">Sodium</span><span>1mg</span></div>
       <div class="nf-row major"><span data-t="nf_carb">Total Carbohydrate</span><span>41g</span></div>
       <div class="nf-row sub"><span data-t="nf_fibre">Dietary Fibre</span><span>2.1g · <span class="nf-dv">8%</span></span></div>
       <div class="nf-row major"><span data-t="nf_protein">Protein</span><span>4.1g</span></div>
-      <div class="nf-row"><span>Niacin (B3)</span><span class="nf-dv">12% DV</span></div>
-      <div class="nf-row"><span>Thiamine (B1)</span><span class="nf-dv">9% DV</span></div>
-      <div class="nf-row"><span>Glycaemic Index</span><span class="nf-dv">~52 (Low)</span></div>
+      <div class="nf-row"><span data-t="nf_niacin">Niacin (B3)</span><span class="nf-dv">12% DV</span></div>
+      <div class="nf-row"><span data-t="nf_thiamine">Thiamine (B1)</span><span class="nf-dv">9% DV</span></div>
+      <div class="nf-row"><span data-t="nf_gi">Glycaemic Index</span><span class="nf-dv" data-t="nf_gi_val">~52 (Low)</span></div>
     </div>
     <div class="nutrition-info">
-      <h4>Why heritage Sona Masuri is different</h4>
-      <p>The commercial Sona Masuri sold in supermarkets is a hybrid developed for yield and appearance. This is the original open-pollinated landrace — lighter, more aromatic, and with a genuinely lower glycaemic index than the hybrid.</p>
+      <h4 data-t="nf_s_title">Why heritage Sona Masuri is different</h4>
+      <p data-t="nf_s_p">The commercial Sona Masuri sold in supermarkets is a hybrid developed for yield and appearance. This is the original open-pollinated landrace — lighter, more aromatic, and with a genuinely lower glycaemic index than the hybrid.</p>
       <ul class="benefit-list">
-        <li>Lower GI (~52) versus commercial hybrid Sona Masuri (~65–70)</li>
-        <li>B vitamin profile intact — not stripped by over-milling</li>
-        <li>Lighter on the stomach; ideal for diabetic-friendly cooking</li>
-        <li>Seed lineage traceable; no genetic modification, no cross-breeding</li>
-        <li>Open-pollinated: farmers can save and replant seed each year</li>
+        <li data-t="nf_s_b1">Lower GI (~52) versus commercial hybrid Sona Masuri (~65–70)</li>
+        <li data-t="nf_s_b2">B vitamin profile intact — not stripped by over-milling</li>
+        <li data-t="nf_s_b3">Lighter on the stomach; ideal for diabetic-friendly cooking</li>
+        <li data-t="nf_s_b4">Seed lineage traceable; no genetic modification, no cross-breeding</li>
+        <li data-t="nf_s_b5">Open-pollinated: farmers can save and replant seed each year</li>
       </ul>
     </div>
   </div>
@@ -383,7 +383,7 @@
   <div id="nut-navara" class="nutrition-panel">
     <div class="nutrition-facts">
       <h3 data-t="nf_title">Nutrition Facts</h3>
-      <div class="nf-serving">Serving size: 1 cup cooked (185g) · Navara</div>
+      <div class="nf-serving" data-t="nf_n_serving">Serving size: 1 cup cooked (185g) · Navara</div>
       <div class="nf-row major"><span data-t="nf_calories">Calories</span><span>220</span></div>
       <div class="nf-row major"><span data-t="nf_fat">Total Fat</span><span>2.1g</span></div>
       <div class="nf-row major"><span data-t="nf_sodium">Sodium</span><span>6mg</span></div>
@@ -391,18 +391,18 @@
       <div class="nf-row sub"><span data-t="nf_fibre">Dietary Fibre</span><span>3.2g · <span class="nf-dv">11%</span></span></div>
       <div class="nf-row major"><span data-t="nf_protein">Protein</span><span>5.8g</span></div>
       <div class="nf-row"><span data-t="nf_iron">Iron</span><span class="nf-dv">16% DV</span></div>
-      <div class="nf-row"><span>Zinc</span><span class="nf-dv">14% DV</span></div>
-      <div class="nf-row"><span>Polyphenols</span><span class="nf-dv">★★★★</span></div>
+      <div class="nf-row"><span data-t="nf_zinc">Zinc</span><span class="nf-dv">14% DV</span></div>
+      <div class="nf-row"><span data-t="nf_poly">Polyphenols</span><span class="nf-dv">★★★★</span></div>
     </div>
     <div class="nutrition-info">
-      <h4>Why Navara is special</h4>
-      <p>Navara is listed in Ashtanga Hridayam, one of Ayurveda's foundational texts, as a food medicine. It is prescribed during Karkidaka — Kerala's traditional healing month in the monsoon — as the base of a rejuvenating porridge.</p>
+      <h4 data-t="nf_n_title">Why Navara is special</h4>
+      <p data-t="nf_n_p">Navara is listed in Ashtanga Hridayam, one of Ayurveda's foundational texts, as a food medicine. It is prescribed during Karkidaka — Kerala's traditional healing month in the monsoon — as the base of a rejuvenating porridge.</p>
       <ul class="benefit-list">
-        <li>Classified in Ayurveda as Shali rice — the finest medicinal grade</li>
-        <li>Used in Navarakizhi, the Ayurvedic therapeutic massage treatment</li>
-        <li>High polyphenol content linked to anti-inflammatory effects</li>
-        <li>Recommended for post-illness recovery and strength rebuilding</li>
-        <li>Registered as a GI-tagged variety under Kerala's heritage crop programme</li>
+        <li data-t="nf_n_b1">Classified in Ayurveda as Shali rice — the finest medicinal grade</li>
+        <li data-t="nf_n_b2">Used in Navarakizhi, the Ayurvedic therapeutic massage treatment</li>
+        <li data-t="nf_n_b3">High polyphenol content linked to anti-inflammatory effects</li>
+        <li data-t="nf_n_b4">Recommended for post-illness recovery and strength rebuilding</li>
+        <li data-t="nf_n_b5">Registered as a GI-tagged variety under Kerala's heritage crop programme</li>
       </ul>
     </div>
   </div>
@@ -428,14 +428,14 @@
         </div>
         <div class="recipe-body">
           <div class="recipe-meta">
-            <span>⏱ 45 mins</span>
-            <span>👥 2 servings</span>
+            <span data-t="time_45">⏱ 45 mins</span>
+            <span data-t="serv_2">👥 2 servings</span>
             <span data-t="rec_healing">⭐ Healing</span>
           </div>
           <p class="recipe-desc" data-t="rec1_desc">The traditional monsoon-month porridge prescribed in Ayurveda for body restoration. Slow-cooked with medicinal herbs and coconut milk, it is warming, deeply nourishing, and tastes like being cared for.</p>
           <div class="recipe-ingredients">
             <strong data-t="rec_ingredients">Key Ingredients</strong>
-            Navara rice · Coconut milk · Cumin · Dried ginger · Cardamom · Rock salt · Ghee · Curry leaves
+            <span data-t="rec1_ing">Navara rice · Coconut milk · Cumin · Dried ginger · Cardamom · Rock salt · Ghee · Curry leaves</span>
           </div>
         </div>
       </div>
@@ -448,14 +448,14 @@
         </div>
         <div class="recipe-body">
           <div class="recipe-meta">
-            <span>⏱ 50 mins</span>
-            <span>👥 4 servings</span>
+            <span data-t="time_50">⏱ 50 mins</span>
+            <span data-t="serv_4">👥 4 servings</span>
             <span data-t="rec_festive">⭐ Festive</span>
           </div>
           <p class="recipe-desc" data-t="rec2_desc">A stunning deep-purple payasam made with slow-cooked Kavuni rice, jaggery, and thick coconut milk. Served at festivals across Tamil Nadu and Karnataka. The colour is extraordinary; the taste is profound.</p>
           <div class="recipe-ingredients">
             <strong data-t="rec_ingredients">Key Ingredients</strong>
-            Black Kavuni rice · Coconut milk · Jaggery · Cardamom · Cashews · Raisins · Ghee
+            <span data-t="rec2_ing">Black Kavuni rice · Coconut milk · Jaggery · Cardamom · Cashews · Raisins · Ghee</span>
           </div>
         </div>
       </div>
@@ -468,14 +468,14 @@
         </div>
         <div class="recipe-body">
           <div class="recipe-meta">
-            <span>⏱ 35 mins</span>
-            <span>👥 4 servings</span>
+            <span data-t="time_35">⏱ 35 mins</span>
+            <span data-t="serv_4">👥 4 servings</span>
             <span data-t="rec_celebratory">⭐ Celebratory</span>
           </div>
           <p class="recipe-desc" data-t="rec3_desc">The same rice used in Kerala's famed Malabar Biryanis, cooked simply as a vegetable pulao. Jeerakasala's natural fragrance means you need far fewer spices — the rice does the work. Effortlessly elegant.</p>
           <div class="recipe-ingredients">
             <strong data-t="rec_ingredients">Key Ingredients</strong>
-            Jeerakasala rice · Ghee · Whole spices · Shallots · Green peas · Mint · Rose water
+            <span data-t="rec3_ing">Jeerakasala rice · Ghee · Whole spices · Shallots · Green peas · Mint · Rose water</span>
           </div>
         </div>
       </div>
@@ -488,14 +488,14 @@
         </div>
         <div class="recipe-body">
           <div class="recipe-meta">
-            <span>⏱ 60 mins</span>
-            <span>👥 3 servings</span>
+            <span data-t="time_60">⏱ 60 mins</span>
+            <span data-t="serv_3">👥 3 servings</span>
             <span data-t="rec_comfort">⭐ Daily comfort</span>
           </div>
           <p class="recipe-desc" data-t="rec4_desc">Matta rice cooked until just soft, mixed with thick homemade curd and tempered with mustard, curry leaves and dried chilli. This is Kerala's soul food — earthy, probiotic-rich, and deeply satisfying.</p>
           <div class="recipe-ingredients">
             <strong data-t="rec_ingredients">Key Ingredients</strong>
-            Red Matta rice · Full-fat curd · Mustard seeds · Curry leaves · Green chilli · Ginger · Pomegranate
+            <span data-t="rec4_ing">Red Matta rice · Full-fat curd · Mustard seeds · Curry leaves · Green chilli · Ginger · Pomegranate</span>
           </div>
         </div>
       </div>
@@ -508,14 +508,14 @@
         </div>
         <div class="recipe-body">
           <div class="recipe-meta">
-            <span>⏱ 30 mins</span>
-            <span>👥 2 servings</span>
+            <span data-t="time_30">⏱ 30 mins</span>
+            <span data-t="serv_2">👥 2 servings</span>
             <span data-t="rec_restorative">⭐ Restorative</span>
           </div>
           <p class="recipe-desc" data-t="rec5_desc">Simple Navara conjee with salt, ghee, and a curl of dry ginger. The traditional pre-sleep and recovery meal of Kerala. Requires no recipe to love — just slowness and good rice. Best made in an earthen pot.</p>
           <div class="recipe-ingredients">
             <strong data-t="rec_ingredients">Key Ingredients</strong>
-            Navara rice · Water · Sea salt · Ghee · Dry ginger · Black pepper
+            <span data-t="rec5_ing">Navara rice · Water · Sea salt · Ghee · Dry ginger · Black pepper</span>
           </div>
         </div>
       </div>
@@ -528,14 +528,14 @@
         </div>
         <div class="recipe-body">
           <div class="recipe-meta">
-            <span>⏱ 25 mins</span>
-            <span>👥 4 servings</span>
+            <span data-t="time_25">⏱ 25 mins</span>
+            <span data-t="serv_4">👥 4 servings</span>
             <span data-t="rec_temple">⭐ Temple food</span>
           </div>
           <p class="recipe-desc" data-t="rec6_desc">Chitranna — bright with turmeric, sharp with fresh lemon, studded with peanuts and curry leaves. The firm grains of Bapatla Samba stay individual even when mixed. The temple food of South India.</p>
           <div class="recipe-ingredients">
             <strong data-t="rec_ingredients">Key Ingredients</strong>
-            Bapatla Samba rice · Fresh lemon · Turmeric · Mustard seeds · Peanuts · Curry leaves · Channa dal
+            <span data-t="rec6_ing">Bapatla Samba rice · Fresh lemon · Turmeric · Mustard seeds · Peanuts · Curry leaves · Channa dal</span>
           </div>
         </div>
       </div>
