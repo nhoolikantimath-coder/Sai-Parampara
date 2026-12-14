@@ -567,7 +567,7 @@ Object.assign(T.en, {
   "sf_pill3": "4 years of permaculture",
   "sf_pill4": "Chemical-free",
   "sf_seed_h": "Seed from Kakkera",
-  "sf_seed_p": "Shri Devindrappa Bhoyi of Kakkera (Shorapur taluk, Yadgir district) provided the Kari Gajavili paddy seed. Shristi Farms has grown it over the last couple of years at Kabanali, Khanapur taluk, Belagavi district.",
+  "sf_seed_p": "Shri Devendrappa Bhoyi of Kakkera (Shorapur taluk, Yadgir district) provided the Kari Gajavili paddy seed. Shristi Farms has grown it over the last couple of years at Kabanali, Khanapur taluk, Belagavi district.",
   "sf_seed_link": "See the 23 Kakkera varieties →",
   "lc_label": "From Seed to Harvest",
   "lc_h2": "The life of Kari Gajavili at Shristi Farms",
@@ -623,7 +623,7 @@ Object.assign(T.hi, {
   "sf_pill3": "4 वर्ष पर्माकल्चर",
   "sf_pill4": "रसायन-मुक्त",
   "sf_seed_h": "कक्केरा से आया बीज",
-  "sf_seed_p": "यादगीर ज़िले के शोरापुर तालुका में कक्केरा के श्री देविंद्रप्पा भोयी ने करी गजविली धान का बीज दिया। सृष्टि फ़ार्म्स पिछले दो वर्षों से इसे बेलगावी ज़िले के खानापुर तालुका में कबनाली में उगा रहा है।",
+  "sf_seed_p": "यादगीर ज़िले के शोरापुर तालुका में कक्केरा के श्री देवेंद्रप्पा भोयी ने करी गजविली धान का बीज दिया। सृष्टि फ़ार्म्स पिछले दो वर्षों से इसे बेलगावी ज़िले के खानापुर तालुका में कबनाली में उगा रहा है।",
   "sf_seed_link": "कक्केरा की 23 किस्में देखें →",
   "lc_label": "बीज से फ़सल तक",
   "lc_h2": "सृष्टि फ़ार्म्स में करी गजविली का जीवन-चक्र",
@@ -640,6 +640,115 @@ Object.assign(T.hi, {
   "g9": "मड़ाई और अनाज सुखाना",
   "g10": "कटाई के बाद पुआल का ढेर और ठूँठ",
   "pv_link": "सृष्टि फ़ार्म्स में उगते देखें →"
+});
+
+// ═══════════════════════════════════════════════
+// FOUNDERS PAGE
+// ═══════════════════════════════════════════════
+Object.assign(T.en, {
+  "nav_founders": "Founders",
+  "back_home": "← Back to home",
+  "fd_label": "The People Behind Sai Parampara",
+  "fd_h1": "Our <em>Founders</em>",
+  "fd_intro": "Sai Parampara is founded by two people rooted in farming: a retired agriculture officer who now farms naturally in the Western Ghats, and a farmer from Kakkera who conserves desi paddy seed.",
+  "f1_role": "Founder",
+  "f1_name": "Dr C.M. Hoolikantimath",
+  "f1_p1": "Retired Deputy Director of Agriculture. Owner of Shristi Farms in Kabanali, Khanapur taluk, where he practises permaculture and natural, chemical-free farming inside the Bhimgad Eco-Sensitive Zone.",
+  "f1_soon": "Full profile and photos coming soon.",
+  "f1_link": "Visit Shristi Farms →",
+  "f2_role": "Co-founder",
+  "f2_name": "Shri Devendrappa Somaningappa Bhoyi",
+  "f2_place": "Kakkera, Surapura (Shorapur) taluk, Yadgir district",
+  "f2_p1": "A desi paddy seed conserver and organic farmer from Kakkera in northern Karnataka. His work in agriculture has been recognised at the taluk, state and national level.",
+  "f2_p2": "He supplied the Kari Gajavili seed that Shristi Farms now grows at Kabanali.",
+  "f2_link": "See Kari Gajavili at Shristi Farms →",
+  "ach_h": "Honours and recognition",
+  "a1_date": "5 October 2025 · New Delhi",
+  "a1_title": "Sant Ishwar Vishisht Seva Samman",
+  "a1_p": "Awarded by the Sant Ishwar Samman Samiti for his outstanding contribution and service in the rural sector, at the Bharat Ratna C. Subramaniam Auditorium, Pusa, New Delhi.",
+  "a2_date": "4 November 2025 · Surapura",
+  "a2_title": "Kuvempu Prashasti",
+  "a2_p": "Presented by the Karnataka Rakshana Vedike, Surapura taluk unit, at its Rajyotsava celebration, recognising his notable service in agriculture as a desi paddy seed conserver and organic farmer.",
+  "a3_date": "12–13 January 2017 · Davanagere",
+  "a3_title": "State Level Innovative Farmers Conference",
+  "a3_p": "Took part in the conference held by ICAR-Taralabalu Krishi Vigyan Kendra, Davanagere and the National Innovation Foundation–India, and shared his success story of adopting modern farming methods with fellow farmers.",
+  "gal_h": "From the archive",
+  "c1": "Sant Ishwar Samman trophy",
+  "c2": "Sant Ishwar Vishisht Seva Samman certificate, 2025",
+  "c3": "Kuvempu Prashasti, KaRaVe Rajyotsava, 2025",
+  "c4": "Innovative Farmers Conference certificate, 2017",
+  "c5": "In his paddy field",
+  "founders_link": "Meet our founders →"
+});
+Object.assign(T.kn, {
+  "nav_founders": "ಸಂಸ್ಥಾಪಕರು",
+  "back_home": "← ಮುಖಪುಟಕ್ಕೆ ಹಿಂತಿರುಗಿ",
+  "fd_label": "ಸಾಯಿ ಪರಂಪರದ ಹಿಂದಿನ ವ್ಯಕ್ತಿಗಳು",
+  "fd_h1": "ನಮ್ಮ <em>ಸಂಸ್ಥಾಪಕರು</em>",
+  "fd_intro": "ಸಾಯಿ ಪರಂಪರವನ್ನು ಕೃಷಿಯಲ್ಲಿ ಬೇರೂರಿರುವ ಇಬ್ಬರು ಸ್ಥಾಪಿಸಿದ್ದಾರೆ: ಈಗ ಪಶ್ಚಿಮ ಘಟ್ಟದಲ್ಲಿ ನೈಸರ್ಗಿಕ ಕೃಷಿ ಮಾಡುತ್ತಿರುವ ನಿವೃತ್ತ ಕೃಷಿ ಅಧಿಕಾರಿ, ಮತ್ತು ದೇಸಿ ಭತ್ತದ ಬೀಜಗಳನ್ನು ಸಂರಕ್ಷಿಸುವ ಕಕ್ಕೇರಾದ ರೈತ.",
+  "f1_role": "ಸಂಸ್ಥಾಪಕರು",
+  "f1_name": "ಡಾ. ಸಿ.ಎಂ. ಹೂಲಿಕಂಠಿಮಠ",
+  "f1_p1": "ನಿವೃತ್ತ ಕೃಷಿ ಉಪನಿರ್ದೇಶಕರು. ಖಾನಾಪುರ ತಾಲ್ಲೂಕಿನ ಕಬನಾಳಿಯಲ್ಲಿರುವ ಸೃಷ್ಟಿ ಫಾರ್ಮ್ಸ್‌ನ ಮಾಲೀಕರು; ಭೀಮಗಡ ಪರಿಸರ ಸೂಕ್ಷ್ಮ ವಲಯದೊಳಗೆ ಪರ್ಮಾಕಲ್ಚರ್ ಮತ್ತು ನೈಸರ್ಗಿಕ, ರಾಸಾಯನಿಕ ಮುಕ್ತ ಕೃಷಿ ಮಾಡುತ್ತಿದ್ದಾರೆ.",
+  "f1_soon": "ಸಂಪೂರ್ಣ ಪರಿಚಯ ಮತ್ತು ಚಿತ್ರಗಳು ಶೀಘ್ರದಲ್ಲೇ.",
+  "f1_link": "ಸೃಷ್ಟಿ ಫಾರ್ಮ್ಸ್ ನೋಡಿ →",
+  "f2_role": "ಸಹ-ಸಂಸ್ಥಾಪಕರು",
+  "f2_name": "ಶ್ರೀ ದೇವಿಂದ್ರಪ್ಪ ಸೋಮನಿಂಗಪ್ಪ ಭೋಯಿ",
+  "f2_place": "ಕಕ್ಕೇರಾ, ಸುರಪುರ ತಾಲ್ಲೂಕು, ಯಾದಗಿರಿ ಜಿಲ್ಲೆ",
+  "f2_p1": "ಉತ್ತರ ಕರ್ನಾಟಕದ ಕಕ್ಕೇರಾದ ದೇಸಿ ಭತ್ತದ ತಳಿ ಸಂರಕ್ಷಕರು ಮತ್ತು ಸಾವಯವ ಕೃಷಿಕರು. ಕೃಷಿ ಕ್ಷೇತ್ರದಲ್ಲಿ ಅವರ ಸೇವೆಗೆ ತಾಲ್ಲೂಕು, ರಾಜ್ಯ ಮತ್ತು ರಾಷ್ಟ್ರ ಮಟ್ಟದಲ್ಲಿ ಮನ್ನಣೆ ದೊರೆತಿದೆ.",
+  "f2_p2": "ಸೃಷ್ಟಿ ಫಾರ್ಮ್ಸ್ ಈಗ ಕಬನಾಳಿಯಲ್ಲಿ ಬೆಳೆಯುತ್ತಿರುವ ಕರಿ ಗಜವಿಲಿ ಬೀಜವನ್ನು ನೀಡಿದವರು ಇವರೇ.",
+  "f2_link": "ಸೃಷ್ಟಿ ಫಾರ್ಮ್ಸ್‌ನಲ್ಲಿ ಕರಿ ಗಜವಿಲಿ ನೋಡಿ →",
+  "ach_h": "ಗೌರವ ಮತ್ತು ಪ್ರಶಸ್ತಿಗಳು",
+  "a1_date": "5 ಅಕ್ಟೋಬರ್ 2025 · ನವದೆಹಲಿ",
+  "a1_title": "ಸಂತ ಈಶ್ವರ ವಿಶಿಷ್ಟ ಸೇವಾ ಸಮ್ಮಾನ",
+  "a1_p": "ಗ್ರಾಮೀಣ ಕ್ಷೇತ್ರದಲ್ಲಿ ಅವರ ಉತ್ಕೃಷ್ಟ ಕೊಡುಗೆ ಮತ್ತು ಆದರ್ಶ ಸೇವೆಗಾಗಿ ಸಂತ ಈಶ್ವರ ಸಮ್ಮಾನ ಸಮಿತಿಯು ನವದೆಹಲಿಯ ಪೂಸಾದ ಭಾರತ ರತ್ನ ಸಿ. ಸುಬ್ರಮಣ್ಯಂ ಸಭಾಂಗಣದಲ್ಲಿ ಪ್ರದಾನ ಮಾಡಿತು.",
+  "a2_date": "4 ನವೆಂಬರ್ 2025 · ಸುರಪುರ",
+  "a2_title": "ಕುವೆಂಪು ಪ್ರಶಸ್ತಿ",
+  "a2_p": "ದೇಸಿ ಭತ್ತದ ತಳಿ ಸಂರಕ್ಷಕರು ಮತ್ತು ಸಾವಯವ ಕೃಷಿಕರಾಗಿ ಕೃಷಿ ಕ್ಷೇತ್ರದಲ್ಲಿ ಸಲ್ಲಿಸಿದ ಗಣನೀಯ ಸೇವೆಯನ್ನು ಗುರುತಿಸಿ, ಕರ್ನಾಟಕ ರಕ್ಷಣಾ ವೇದಿಕೆ ಸುರಪುರ ತಾಲ್ಲೂಕು ಘಟಕವು ಕರವೇ ರಾಜ್ಯೋತ್ಸವ ಸಂಭ್ರಮ ಕಾರ್ಯಕ್ರಮದಲ್ಲಿ ಪ್ರದಾನ ಮಾಡಿತು.",
+  "a3_date": "12–13 ಜನವರಿ 2017 · ದಾವಣಗೆರೆ",
+  "a3_title": "ರಾಜ್ಯ ಮಟ್ಟದ ಅನುಶೋಧಕ ರೈತರ ಸಮ್ಮೇಳನ",
+  "a3_p": "ಐಸಿಎಆರ್-ತರಳಬಾಳು ಕೃಷಿ ವಿಜ್ಞಾನ ಕೇಂದ್ರ, ದಾವಣಗೆರೆ ಮತ್ತು ರಾಷ್ಟ್ರೀಯ ನಾವೀನ್ಯತಾ ಪ್ರತಿಷ್ಠಾನ–ಭಾರತ ಆಯೋಜಿಸಿದ ಸಮ್ಮೇಳನದಲ್ಲಿ ಭಾಗವಹಿಸಿ, ಕೃಷಿಯಲ್ಲಿ ಆಧುನಿಕ ಪದ್ಧತಿಗಳನ್ನು ಅಳವಡಿಸಿಕೊಂಡ ತಮ್ಮ ಯಶೋಗಾಥೆಯನ್ನು ರೈತರೊಂದಿಗೆ ಹಂಚಿಕೊಂಡರು.",
+  "gal_h": "ಚಿತ್ರ ಸಂಗ್ರಹ",
+  "c1": "ಸಂತ ಈಶ್ವರ ಸಮ್ಮಾನ ಸ್ಮರಣಿಕೆ",
+  "c2": "ಸಂತ ಈಶ್ವರ ವಿಶಿಷ್ಟ ಸೇವಾ ಸಮ್ಮಾನ ಪ್ರಮಾಣಪತ್ರ, 2025",
+  "c3": "ಕುವೆಂಪು ಪ್ರಶಸ್ತಿ, ಕರವೇ ರಾಜ್ಯೋತ್ಸವ, 2025",
+  "c4": "ಅನುಶೋಧಕ ರೈತರ ಸಮ್ಮೇಳನ ಪ್ರಮಾಣಪತ್ರ, 2017",
+  "c5": "ತಮ್ಮ ಭತ್ತದ ಹೊಲದಲ್ಲಿ",
+  "founders_link": "ನಮ್ಮ ಸಂಸ್ಥಾಪಕರನ್ನು ಭೇಟಿಯಾಗಿ →"
+});
+Object.assign(T.hi, {
+  "nav_founders": "संस्थापक",
+  "back_home": "← होम पेज पर वापस",
+  "fd_label": "साई परंपरा के पीछे के लोग",
+  "fd_h1": "हमारे <em>संस्थापक</em>",
+  "fd_intro": "साई परंपरा की स्थापना खेती से जुड़े दो लोगों ने की है: एक सेवानिवृत्त कृषि अधिकारी जो अब पश्चिमी घाट में प्राकृतिक खेती करते हैं, और कक्केरा के एक किसान जो देसी धान के बीजों का संरक्षण करते हैं।",
+  "f1_role": "संस्थापक",
+  "f1_name": "डॉ. सी.एम. हूलिकंठीमठ",
+  "f1_p1": "सेवानिवृत्त उप कृषि निदेशक। खानापुर तालुका के कबनाली में सृष्टि फ़ार्म्स के मालिक, जहाँ वे भीमगढ़ पर्यावरण-संवेदनशील क्षेत्र के भीतर पर्माकल्चर और प्राकृतिक, रसायन-मुक्त खेती करते हैं।",
+  "f1_soon": "पूरा परिचय और तस्वीरें जल्द ही।",
+  "f1_link": "सृष्टि फ़ार्म्स देखें →",
+  "f2_role": "सह-संस्थापक",
+  "f2_name": "श्री देवेंद्रप्पा सोमनिंगप्पा भोयी",
+  "f2_place": "कक्केरा, सुरपुर (शोरापुर) तालुका, यादगीर ज़िला",
+  "f2_p1": "उत्तर कर्नाटक के कक्केरा के देसी धान बीज संरक्षक और जैविक किसान। कृषि क्षेत्र में उनकी सेवा को तालुका, राज्य और राष्ट्रीय स्तर पर सम्मान मिला है।",
+  "f2_p2": "सृष्टि फ़ार्म्स अब कबनाली में जो करी गजविली उगा रहा है, उसका बीज उन्होंने ही दिया।",
+  "f2_link": "सृष्टि फ़ार्म्स में करी गजविली देखें →",
+  "ach_h": "सम्मान और पुरस्कार",
+  "a1_date": "5 अक्टूबर 2025 · नई दिल्ली",
+  "a1_title": "संत ईश्वर विशिष्ट सेवा सम्मान",
+  "a1_p": "ग्रामीण क्षेत्र में उनके उत्कृष्ट योगदान और आदर्श सेवा भावना के लिए संत ईश्वर सम्मान समिति द्वारा भारत रत्न सी. सुब्रमण्यम ऑडिटोरियम, पूसा, नई दिल्ली में प्रदान किया गया।",
+  "a2_date": "4 नवंबर 2025 · सुरपुर",
+  "a2_title": "कुवेंपु प्रशस्ति",
+  "a2_p": "देसी धान बीज संरक्षक और जैविक किसान के रूप में कृषि क्षेत्र में उनकी उल्लेखनीय सेवा के लिए, कर्नाटक रक्षण वेदिके की सुरपुर तालुका इकाई ने अपने राज्योत्सव समारोह में प्रदान किया।",
+  "a3_date": "12–13 जनवरी 2017 · दावणगेरे",
+  "a3_title": "राज्य स्तरीय नवोन्मेषी किसान सम्मेलन",
+  "a3_p": "आईसीएआर-तरलबालु कृषि विज्ञान केंद्र, दावणगेरे और नेशनल इनोवेशन फ़ाउंडेशन–इंडिया द्वारा आयोजित सम्मेलन में भाग लिया और खेती में आधुनिक तरीके अपनाने की अपनी सफलता की कहानी किसानों के साथ साझा की।",
+  "gal_h": "चित्र संग्रह",
+  "c1": "संत ईश्वर सम्मान स्मृति-चिह्न",
+  "c2": "संत ईश्वर विशिष्ट सेवा सम्मान प्रमाणपत्र, 2025",
+  "c3": "कुवेंपु प्रशस्ति, करवे राज्योत्सव, 2025",
+  "c4": "नवोन्मेषी किसान सम्मेलन प्रमाणपत्र, 2017",
+  "c5": "अपने धान के खेत में",
+  "founders_link": "हमारे संस्थापकों से मिलें →"
 });
 
 // Kannada is the default language on every page load.
@@ -690,7 +799,8 @@ function showNutrition(id, btn) {
 // Note: GitHub Pages is static, so this form does not send anything yet.
 // Connect a form service (e.g. Formspree) to receive enquiries.
 // ═══════════════════════════════════════════════
-document.getElementById('enquiry-form').addEventListener('submit', function(e) {
+const enquiryForm = document.getElementById('enquiry-form');
+if (enquiryForm) enquiryForm.addEventListener('submit', function(e) {
   e.preventDefault();
   this.style.display = 'none';
   const success = document.getElementById('form-success');
