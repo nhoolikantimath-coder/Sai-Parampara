@@ -554,6 +554,94 @@ Object.assign(T.hi, {
   partner_map_link: "Google Maps में खोलें",
 });
 
+// ═══════════════════════════════════════════════
+// SHRISTI FARMS + KARI GAJAVILI LIFE CYCLE
+// ═══════════════════════════════════════════════
+Object.assign(T.en, {
+  "sf_label": "Our Farm Partner",
+  "sf_h2": "Shristi Farms, <em>Kabanali</em>",
+  "sf_owner": "Owned by Dr C.M. Hoolikantimath, Retired Deputy Director of Agriculture",
+  "sf_p1": "Located in the Western Ghats village of Kabanali—inside the Bhimgad Wildlife Sanctuary Ecologically Sensitive Zone in Khanapur—Shristi Farms has spent the past four years championing permaculture and natural, chemical-free farming. Aligned with strict regional conservation standards, their work nurtures living soil and protects native biodiversity while cultivating heritage crops in harmony with the forest.",
+  "sf_pill1": "Western Ghats",
+  "sf_pill2": "Bhimgad Eco-Sensitive Zone",
+  "sf_pill3": "4 years of permaculture",
+  "sf_pill4": "Chemical-free",
+  "sf_seed_h": "Seed from Kakkera",
+  "sf_seed_p": "Shri Devindrappa Bhoyi of Kakkera (Shorapur taluk, Yadgir district) provided the Kari Gajavili paddy seed. Shristi Farms has grown it over the last couple of years at Kabanali, Khanapur taluk, Belagavi district.",
+  "sf_seed_link": "See the 23 Kakkera varieties →",
+  "lc_label": "From Seed to Harvest",
+  "lc_h2": "The life of Kari Gajavili at Shristi Farms",
+  "lc_p": "One season of this heirloom black paddy, from ploughing the field to the harvest, photographed at Kabanali.",
+  "lc_video_cap": "Video: from ploughing to harvest",
+  "g1": "Ploughing the field with bullocks",
+  "g2": "Transplanting seedlings from the nursery",
+  "g3": "Young plants settling into the field",
+  "g4": "Natural crop care: spraying jeevamrutha and neem oil",
+  "g5": "Lush green growth",
+  "g6": "Dark purple-black panicles appear",
+  "g7": "A field of black paddy against the forest",
+  "g8": "Field puja as the crop ripens",
+  "g9": "Threshing and drying the harvest",
+  "g10": "Straw stack and stubble after harvest",
+  "pv_link": "See it grown at Shristi Farms →"
+});
+Object.assign(T.kn, {
+  "sf_label": "ನಮ್ಮ ಕೃಷಿ ಪಾಲುದಾರರು",
+  "sf_h2": "ಸೃಷ್ಟಿ ಫಾರ್ಮ್ಸ್, <em>ಕಬನಾಳಿ</em>",
+  "sf_owner": "ಮಾಲೀಕರು: ಡಾ. ಸಿ.ಎಂ. ಹೂಲಿಕಂಟಿಮಠ, ನಿವೃತ್ತ ಕೃಷಿ ಉಪನಿರ್ದೇಶಕರು",
+  "sf_p1": "ಖಾನಾಪುರದ ಭೀಮಗಡ ವನ್ಯಜೀವಿ ಅಭಯಾರಣ್ಯದ ಪರಿಸರ ಸೂಕ್ಷ್ಮ ವಲಯದೊಳಗಿರುವ ಪಶ್ಚಿಮ ಘಟ್ಟದ ಹಳ್ಳಿ ಕಬನಾಳಿಯಲ್ಲಿ ಸೃಷ್ಟಿ ಫಾರ್ಮ್ಸ್ ಇದೆ. ಕಳೆದ ನಾಲ್ಕು ವರ್ಷಗಳಿಂದ ಅದು ಪರ್ಮಾಕಲ್ಚರ್ ಮತ್ತು ನೈಸರ್ಗಿಕ, ರಾಸಾಯನಿಕ ಮುಕ್ತ ಕೃಷಿಯನ್ನು ಮುನ್ನಡೆಸುತ್ತಿದೆ. ಪ್ರದೇಶದ ಕಟ್ಟುನಿಟ್ಟಾದ ಸಂರಕ್ಷಣಾ ಮಾನದಂಡಗಳಿಗೆ ಅನುಗುಣವಾಗಿ, ಅವರ ಕೆಲಸ ಜೀವಂತ ಮಣ್ಣನ್ನು ಪೋಷಿಸುತ್ತದೆ, ಸ್ಥಳೀಯ ಜೀವವೈವಿಧ್ಯವನ್ನು ರಕ್ಷಿಸುತ್ತದೆ ಮತ್ತು ಕಾಡಿನೊಂದಿಗೆ ಹೊಂದಿಕೊಂಡು ಪಾರಂಪರಿಕ ಬೆಳೆಗಳನ್ನು ಬೆಳೆಯುತ್ತದೆ.",
+  "sf_pill1": "ಪಶ್ಚಿಮ ಘಟ್ಟ",
+  "sf_pill2": "ಭೀಮಗಡ ಪರಿಸರ ಸೂಕ್ಷ್ಮ ವಲಯ",
+  "sf_pill3": "4 ವರ್ಷಗಳ ಪರ್ಮಾಕಲ್ಚರ್",
+  "sf_pill4": "ರಾಸಾಯನಿಕ ಮುಕ್ತ",
+  "sf_seed_h": "ಕಕ್ಕೇರಾದಿಂದ ಬಂದ ಬೀಜ",
+  "sf_seed_p": "ಯಾದಗಿರಿ ಜಿಲ್ಲೆಯ ಸುರಪುರ ತಾಲ್ಲೂಕಿನ ಕಕ್ಕೇರಾದ ಶ್ರೀ ದೇವಿಂದ್ರಪ್ಪ ಭೋಯಿ ಅವರು ಕರಿ ಗಜವಿಲಿ ಭತ್ತದ ಬೀಜವನ್ನು ನೀಡಿದ್ದಾರೆ. ಸೃಷ್ಟಿ ಫಾರ್ಮ್ಸ್ ಕಳೆದ ಎರಡು ವರ್ಷಗಳಿಂದ ಬೆಳಗಾವಿ ಜಿಲ್ಲೆಯ ಖಾನಾಪುರ ತಾಲ್ಲೂಕಿನ ಕಬನಾಳಿಯಲ್ಲಿ ಇದನ್ನು ಬೆಳೆಯುತ್ತಿದೆ.",
+  "sf_seed_link": "ಕಕ್ಕೇರಾದ 23 ತಳಿಗಳನ್ನು ನೋಡಿ →",
+  "lc_label": "ಬೀಜದಿಂದ ಕೊಯ್ಲಿನವರೆಗೆ",
+  "lc_h2": "ಸೃಷ್ಟಿ ಫಾರ್ಮ್ಸ್‌ನಲ್ಲಿ ಕರಿ ಗಜವಿಲಿಯ ಜೀವನಚಕ್ರ",
+  "lc_p": "ಈ ಪಾರಂಪರಿಕ ಕಪ್ಪು ಭತ್ತದ ಒಂದು ಹಂಗಾಮು — ಉಳುಮೆಯಿಂದ ಕೊಯ್ಲಿನವರೆಗೆ — ಕಬನಾಳಿಯಲ್ಲಿ ತೆಗೆದ ಚಿತ್ರಗಳಲ್ಲಿ.",
+  "lc_video_cap": "ವಿಡಿಯೋ: ಉಳುಮೆಯಿಂದ ಕೊಯ್ಲಿನವರೆಗೆ",
+  "g1": "ಎತ್ತುಗಳಿಂದ ಹೊಲ ಉಳುಮೆ",
+  "g2": "ಸಸಿಮಡಿಯಿಂದ ಸಸಿಗಳ ನಾಟಿ",
+  "g3": "ಹೊಲದಲ್ಲಿ ಬೇರೂರುತ್ತಿರುವ ಎಳೆಯ ಸಸಿಗಳು",
+  "g4": "ನೈಸರ್ಗಿಕ ಬೆಳೆ ಆರೈಕೆ: ಜೀವಾಮೃತ ಮತ್ತು ಬೇವಿನ ಎಣ್ಣೆ ಸಿಂಪಡಣೆ",
+  "g5": "ಹಚ್ಚ ಹಸಿರಾಗಿ ಬೆಳೆದ ಬೆಳೆ",
+  "g6": "ಕಡು ನೇರಳೆ-ಕಪ್ಪು ತೆನೆಗಳು ಮೂಡುತ್ತವೆ",
+  "g7": "ಕಾಡಿನ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಕಪ್ಪು ಭತ್ತದ ಹೊಲ",
+  "g8": "ಬೆಳೆ ಹಣ್ಣಾಗುವಾಗ ಹೊಲದಲ್ಲಿ ಪೂಜೆ",
+  "g9": "ಒಕ್ಕಣೆ ಮತ್ತು ಕಾಳು ಒಣಗಿಸುವುದು",
+  "g10": "ಕೊಯ್ಲಿನ ನಂತರ ಹುಲ್ಲಿನ ಬಣವೆ ಮತ್ತು ಕೂಳೆ",
+  "pv_link": "ಸೃಷ್ಟಿ ಫಾರ್ಮ್ಸ್‌ನಲ್ಲಿ ಬೆಳೆದದ್ದನ್ನು ನೋಡಿ →"
+});
+Object.assign(T.hi, {
+  "sf_label": "हमारे फ़ार्म भागीदार",
+  "sf_h2": "सृष्टि फ़ार्म्स, <em>कबनाली</em>",
+  "sf_owner": "मालिक: डॉ. सी.एम. हूलिकंटीमठ, सेवानिवृत्त उप कृषि निदेशक",
+  "sf_p1": "खानापुर में भीमगढ़ वन्यजीव अभयारण्य के पर्यावरण-संवेदनशील क्षेत्र के भीतर, पश्चिमी घाट के गाँव कबनाली में स्थित सृष्टि फ़ार्म्स पिछले चार वर्षों से पर्माकल्चर और प्राकृतिक, रसायन-मुक्त खेती को आगे बढ़ा रहा है। क्षेत्र के सख़्त संरक्षण मानकों के अनुरूप, उनका काम जीवित मिट्टी को पोषित करता है, स्थानीय जैव-विविधता की रक्षा करता है और जंगल के साथ सामंजस्य में विरासती फ़सलें उगाता है।",
+  "sf_pill1": "पश्चिमी घाट",
+  "sf_pill2": "भीमगढ़ पर्यावरण-संवेदनशील क्षेत्र",
+  "sf_pill3": "4 वर्ष पर्माकल्चर",
+  "sf_pill4": "रसायन-मुक्त",
+  "sf_seed_h": "कक्केरा से आया बीज",
+  "sf_seed_p": "यादगीर ज़िले के शोरापुर तालुका में कक्केरा के श्री देविंद्रप्पा भोयी ने करी गजविली धान का बीज दिया। सृष्टि फ़ार्म्स पिछले दो वर्षों से इसे बेलगावी ज़िले के खानापुर तालुका में कबनाली में उगा रहा है।",
+  "sf_seed_link": "कक्केरा की 23 किस्में देखें →",
+  "lc_label": "बीज से फ़सल तक",
+  "lc_h2": "सृष्टि फ़ार्म्स में करी गजविली का जीवन-चक्र",
+  "lc_p": "इस विरासती काले धान का एक मौसम — जुताई से कटाई तक — कबनाली में ली गई तस्वीरों में।",
+  "lc_video_cap": "वीडियो: जुताई से कटाई तक",
+  "g1": "बैलों से खेत की जुताई",
+  "g2": "नर्सरी से पौधों की रोपाई",
+  "g3": "खेत में जमते नए पौधे",
+  "g4": "प्राकृतिक फ़सल देखभाल: जीवामृत और नीम तेल का छिड़काव",
+  "g5": "हरी-भरी बढ़त",
+  "g6": "गहरे बैंगनी-काले बालियाँ निकलती हैं",
+  "g7": "जंगल के सामने काले धान का खेत",
+  "g8": "फ़सल पकने पर खेत में पूजा",
+  "g9": "मड़ाई और अनाज सुखाना",
+  "g10": "कटाई के बाद पुआल का ढेर और ठूँठ",
+  "pv_link": "सृष्टि फ़ार्म्स में उगते देखें →"
+});
+
 // Kannada is the default language on every page load.
 const DEFAULT_LANG = 'kn';
 let currentLang = DEFAULT_LANG;
