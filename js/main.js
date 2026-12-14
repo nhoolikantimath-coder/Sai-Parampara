@@ -366,7 +366,9 @@ const T = {
   }
 };
 
-let currentLang = 'en';
+// Kannada is the default language on every page load.
+const DEFAULT_LANG = 'kn';
+let currentLang = DEFAULT_LANG;
 
 function setLang(lang, btn) {
   currentLang = lang;
@@ -429,3 +431,8 @@ document.querySelectorAll('.rice-card').forEach(card => {
     card.classList.add('active');
   });
 });
+
+// ═══════════════════════════════════════════════
+// DEFAULT LANGUAGE (no saved preference, so every visitor starts in Kannada)
+// ═══════════════════════════════════════════════
+setLang(DEFAULT_LANG, document.querySelector('.lang-btn[data-lang="' + DEFAULT_LANG + '"]'));
