@@ -511,6 +511,49 @@ const T_EXTRA = {
 };
 Object.keys(T_EXTRA).forEach(l => Object.assign(T[l], T_EXTRA[l]));
 
+// ═══════════════════════════════════════════════
+// PARTNER SECTION (Desi Akki Sanjeevini Kendra, Kakkera)
+// ═══════════════════════════════════════════════
+Object.assign(T.en, {
+  partner_phone_l: "Phone",
+  partner_reg_l: "Farmer Register No.",
+  nav_partner: "Partners",
+  partner_label: "Our Farmer Partner",
+  partner_h2: "Desi Akki Sanjeevini Kendra, <em>Kakkera</em>",
+  partner_p1: "Desi Akki Sanjeevini Kendra is a farmer organisation in Kakkera (also spelled Kekkera), a town in Shorapur taluka of Yadgir district in northern Karnataka. The 23 traditional desi rice varieties listed below are part of their collection.",
+  partner_p2: "Sai Parampara is partnering with the Kendra to bring their produce to your table.",
+  partner_var_h: "23 desi rice varieties from Kakkera",
+  partner_loc_h: "Where they are",
+  partner_loc_p: "Kakkera, Shorapur taluka, Yadgir district, Karnataka",
+  partner_map_link: "Open in Google Maps",
+});
+Object.assign(T.kn, {
+  partner_phone_l: "ದೂರವಾಣಿ",
+  partner_reg_l: "ರೈತ ನೋಂದಣಿ ಸಂಖ್ಯೆ",
+  nav_partner: "ಪಾಲುದಾರರು",
+  partner_label: "ನಮ್ಮ ರೈತ ಪಾಲುದಾರರು",
+  partner_h2: "ದೇಸಿ ಅಕ್ಕಿ ಸಂಜೀವಿನಿ ಕೇಂದ್ರ, <em>ಕಕ್ಕೇರಾ</em>",
+  partner_p1: "ದೇಸಿ ಅಕ್ಕಿ ಸಂಜೀವಿನಿ ಕೇಂದ್ರವು ಉತ್ತರ ಕರ್ನಾಟಕದ ಯಾದಗಿರಿ ಜಿಲ್ಲೆಯ ಸುರಪುರ (ಶೋರಾಪುರ) ತಾಲ್ಲೂಕಿನ ಕಕ್ಕೇರಾ ಪಟ್ಟಣದ ರೈತ ಸಂಸ್ಥೆ. ಕೆಳಗೆ ಪಟ್ಟಿ ಮಾಡಿರುವ 23 ಸಾಂಪ್ರದಾಯಿಕ ದೇಸಿ ಅಕ್ಕಿ ತಳಿಗಳು ಅವರ ಸಂಗ್ರಹದಲ್ಲಿವೆ.",
+  partner_p2: "ಅವರ ಬೆಳೆಯನ್ನು ನಿಮ್ಮ ಮನೆಗೆ ತಲುಪಿಸಲು ಸಾಯಿ ಪರಂಪರ ಈ ಕೇಂದ್ರದೊಂದಿಗೆ ಪಾಲುದಾರಿಕೆ ಮಾಡಿಕೊಳ್ಳುತ್ತಿದೆ.",
+  partner_var_h: "ಕಕ್ಕೇರಾದ 23 ದೇಸಿ ಅಕ್ಕಿ ತಳಿಗಳು",
+  partner_loc_h: "ಅವರು ಎಲ್ಲಿದ್ದಾರೆ",
+  partner_loc_p: "ಕಕ್ಕೇರಾ, ಸುರಪುರ ತಾಲ್ಲೂಕು, ಯಾದಗಿರಿ ಜಿಲ್ಲೆ, ಕರ್ನಾಟಕ",
+  partner_map_link: "Google Maps ನಲ್ಲಿ ತೆರೆಯಿರಿ",
+});
+Object.assign(T.hi, {
+  partner_phone_l: "फ़ोन",
+  partner_reg_l: "किसान पंजीकरण संख्या",
+  nav_partner: "भागीदार",
+  partner_label: "हमारे किसान भागीदार",
+  partner_h2: "देसी अक्की संजीवनी केंद्र, <em>कक्केरा</em>",
+  partner_p1: "देसी अक्की संजीवनी केंद्र उत्तर कर्नाटक के यादगीर ज़िले के शोरापुर तालुका में स्थित कक्केरा कस्बे का एक किसान संगठन है। नीचे दी गई 23 पारंपरिक देसी चावल की किस्में उनके संग्रह में हैं।",
+  partner_p2: "उनकी उपज को आपकी मेज़ तक लाने के लिए साई परंपरा इस केंद्र के साथ साझेदारी कर रहा है।",
+  partner_var_h: "कक्केरा की 23 देसी चावल किस्में",
+  partner_loc_h: "वे कहाँ हैं",
+  partner_loc_p: "कक्केरा, शोरापुर तालुका, यादगीर ज़िला, कर्नाटक",
+  partner_map_link: "Google Maps में खोलें",
+});
+
 // Kannada is the default language on every page load.
 const DEFAULT_LANG = 'kn';
 let currentLang = DEFAULT_LANG;

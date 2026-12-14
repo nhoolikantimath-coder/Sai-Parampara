@@ -462,6 +462,54 @@ nav {
   content: '✦'; color: var(--saffron); font-size: 0.55rem; flex-shrink: 0;
 }
 
+/* PARTNER (Desi Akki Sanjeevini Kendra, Kakkera) */
+.partner { background: var(--cream-dark); padding: 7rem 2rem; }
+.partner-inner { max-width: 1100px; margin: 0 auto; }
+.partner .section-header h2 { color: var(--earth-deep); }
+.partner .section-header h2 em { font-style: italic; color: var(--saffron); }
+.partner-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 3.5rem; align-items: start; }
+.partner-text p { font-size: 0.95rem; line-height: 1.8; color: var(--text-light); margin-bottom: 1.2rem; }
+.partner-sub {
+  font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 400;
+  color: var(--earth-deep); margin: 2rem 0 1rem;
+}
+.partner-map .partner-sub { margin-top: 0; }
+.partner-varieties {
+  list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem 1.5rem;
+}
+.partner-varieties li {
+  display: grid; grid-template-columns: 1.8rem 1fr; column-gap: 0.5rem;
+  padding: 0.55rem 0; border-bottom: 1px solid rgba(184,136,44,0.18);
+}
+.pv-num { grid-row: span 2; font-size: 0.72rem; color: var(--saffron); padding-top: 0.15rem; }
+.pv-kn { font-size: 0.95rem; color: var(--earth-deep); line-height: 1.6; }
+.pv-en { font-size: 0.75rem; color: var(--text-light); letter-spacing: 0.03em; }
+.partner-contact {
+  list-style: none; margin: 0.5rem 0 0.5rem; padding: 1rem 1.25rem;
+  background: var(--cream); border-left: 3px solid var(--saffron);
+  font-size: 0.9rem; color: var(--text); line-height: 1.9;
+}
+.pc-label { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-light); margin-right: 0.4rem; }
+.partner-contact a { color: var(--saffron); font-weight: 500; text-decoration: none; }
+.map-frame {
+  position: relative; aspect-ratio: 4 / 3; border: 1px solid rgba(184,136,44,0.3);
+  border-radius: 2px; overflow: hidden; background: var(--cream);
+}
+.map-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.map-caption { margin-top: 0.9rem; font-size: 0.85rem; color: var(--text); }
+.map-link {
+  display: inline-block; margin-top: 0.75rem; font-size: 0.75rem; letter-spacing: 0.1em;
+  text-transform: uppercase; color: var(--saffron); text-decoration: none;
+  border-bottom: 1px solid var(--saffron); padding-bottom: 2px;
+}
+.map-link:hover { color: var(--earth); border-color: var(--earth); }
+@media (max-width: 768px) {
+  .partner-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+}
+@media (max-width: 340px) {
+  .partner-varieties { grid-template-columns: 1fr; }
+}
+
 /* RICE VARIETIES */
 .varieties {
   background: var(--earth-deep);
